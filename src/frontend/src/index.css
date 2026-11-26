@@ -1,0 +1,198 @@
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/assets/fonts/Satoshi.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 300 600;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "Satoshi", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+    --radius: 0.75rem;
+
+    /* Forged Graphite — warm near-black, amber accent */
+    --background: 0.16 0.006 60;
+    --foreground: 0.94 0.008 80;
+    --card: 0.205 0.007 60;
+    --card-foreground: 0.94 0.008 80;
+    --popover: 0.235 0.008 60;
+    --popover-foreground: 0.94 0.008 80;
+
+    --primary: 0.9 0.01 80;
+    --primary-foreground: 0.17 0.006 60;
+
+    --secondary: 0.25 0.008 60;
+    --secondary-foreground: 0.86 0.008 80;
+    --muted: 0.235 0.007 60;
+    --muted-foreground: 0.62 0.01 70;
+
+    --accent: 0.72 0.13 62;
+    --accent-foreground: 0.16 0.006 60;
+
+    --destructive: 0.64 0.19 25;
+    --destructive-foreground: 0.16 0.006 60;
+
+    --success: 0.72 0.13 155;
+    --success-foreground: 0.16 0.006 60;
+    --warning: 0.79 0.14 78;
+    --warning-foreground: 0.16 0.006 60;
+
+    --border: 0.3 0.008 60;
+    --input: 0.3 0.008 60;
+    --ring: 0.72 0.13 62;
+
+    --chart-1: 0.72 0.13 62;
+    --chart-2: 0.66 0.09 155;
+    --chart-3: 0.6 0.05 250;
+    --chart-4: 0.78 0.11 88;
+    --chart-5: 0.55 0.04 60;
+
+    --sidebar: 0.185 0.006 60;
+    --sidebar-foreground: 0.94 0.008 80;
+    --sidebar-primary: 0.72 0.13 62;
+    --sidebar-primary-foreground: 0.16 0.006 60;
+    --sidebar-accent: 0.25 0.008 60;
+    --sidebar-accent-foreground: 0.86 0.008 80;
+    --sidebar-border: 0.3 0.008 60;
+    --sidebar-ring: 0.72 0.13 62;
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      oklch(0.78 0.14 66),
+      oklch(0.66 0.13 52)
+    );
+    --gradient-subtle: radial-gradient(
+      ellipse at 50% 42%,
+      oklch(0.26 0.02 62 / 0.7),
+      oklch(0.16 0.006 60 / 0) 70%
+    );
+    --glow-amber: 0 0 60px -10px oklch(0.72 0.13 62 / 0.28);
+  }
+
+  .dark {
+    --background: 0.16 0.006 60;
+    --foreground: 0.94 0.008 80;
+    --card: 0.205 0.007 60;
+    --card-foreground: 0.94 0.008 80;
+    --popover: 0.235 0.008 60;
+    --popover-foreground: 0.94 0.008 80;
+
+    --primary: 0.9 0.01 80;
+    --primary-foreground: 0.17 0.006 60;
+
+    --secondary: 0.25 0.008 60;
+    --secondary-foreground: 0.86 0.008 80;
+    --muted: 0.235 0.007 60;
+    --muted-foreground: 0.62 0.01 70;
+
+    --accent: 0.72 0.13 62;
+    --accent-foreground: 0.16 0.006 60;
+
+    --destructive: 0.64 0.19 25;
+    --destructive-foreground: 0.16 0.006 60;
+
+    --success: 0.72 0.13 155;
+    --success-foreground: 0.16 0.006 60;
+    --warning: 0.79 0.14 78;
+    --warning-foreground: 0.16 0.006 60;
+
+    --border: 0.3 0.008 60;
+    --input: 0.3 0.008 60;
+    --ring: 0.72 0.13 62;
+
+    --chart-1: 0.72 0.13 62;
+    --chart-2: 0.66 0.09 155;
+    --chart-3: 0.6 0.05 250;
+    --chart-4: 0.78 0.11 88;
+    --chart-5: 0.55 0.04 60;
+
+    --sidebar: 0.185 0.006 60;
+    --sidebar-foreground: 0.94 0.008 80;
+    --sidebar-primary: 0.72 0.13 62;
+    --sidebar-primary-foreground: 0.16 0.006 60;
+    --sidebar-accent: 0.25 0.008 60;
+    --sidebar-accent-foreground: 0.86 0.008 80;
+    --sidebar-border: 0.3 0.008 60;
+    --sidebar-ring: 0.72 0.13 62;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    background-image: var(--gradient-subtle);
+    background-attachment: fixed;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* Touch surface must never select text or scroll the page while dragging */
+  .fidget-surface {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+  .bg-gradient-subtle {
+    background-image: var(--gradient-subtle);
+  }
+  .glow-amber {
+    box-shadow: var(--glow-amber);
+  }
+  .label-caps {
+    font-family: var(--font-body);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+  .dot-grid {
+    background-image: radial-gradient(
+      oklch(0.4 0.01 60 / 0.35) 1px,
+      transparent 1px
+    );
+    background-size: 22px 22px;
+  }
+}

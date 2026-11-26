@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "drag-chain-and-count",
+    "kind": "interactive",
+    "goal": "Drag the chain, see the movement counter grow, and find the total after a reload",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      13,
+      14
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "steps": [
+      "Drag the chain in the middle of the screen to the right",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Movimientos"
+      },
+      {
+        "afterStep": 0,
+        "assert": "The chain of three black pieces is visible and centered, with the flat buckle above and two teardrop links below"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Movimientos"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-26T18:53:30.366Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "drag",
+        "summary": "drag image \"Cadena articulada interactiva\" to image \"Cadena articulada interactiva\"",
+        "target": {
+          "role": "image",
+          "name": "Cadena articulada interactiva"
+        },
+        "destination": {
+          "role": "image",
+          "name": "Cadena articulada interactiva"
+        }
+      },
+      {
+        "name": "tapAt",
+        "summary": "tap the point (640, 483) on image \"Cadena articulada interactiva\"",
+        "point": {
+          "x": 640,
+          "y": 483
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "within": {
+          "target": {
+            "role": "image",
+            "name": "Cadena articulada interactiva"
+          },
+          "fx": 0.5,
+          "fy": 0.7943
+        }
+      },
+      {
+        "name": "drag",
+        "summary": "drag image \"Cadena articulada interactiva\" to node \"000\"",
+        "target": {
+          "role": "image",
+          "name": "Cadena articulada interactiva"
+        },
+        "destination": {
+          "text": "000"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "reset-counter.e2e.ts::reset-counter",
+      "targetId": "web",
+      "instructionDigest": "fe2782ec6e064bd85ff5c02813762f0b288b51b54b6195e2b9314af3d4ce18bd",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Dragged the chain's bottom link downward on the interactive chain image; the movement counter incremented from 000 to 001, confirming the drag registered. Reset counter button not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "001"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "000"
+      }
+    ],
+    "endWaitMs": 11950,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

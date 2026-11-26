@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "reset-counter",
+    "kind": "interactive",
+    "goal": "Reset the movement counter to zero and keep it at zero after a reload",
+    "requirementIndexes": [
+      12
+    ],
+    "acceptanceCriteriaIndexes": [
+      7
+    ],
+    "steps": [
+      "Drag the chain in the middle of the screen downward",
+      "Press the reset counter button",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Movimientos"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "000"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "000"
+      }
+    ]
+  }
+}

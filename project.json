@@ -1,0 +1,19 @@
+{
+  "overview": "Un fidget táctil minimalista en modo oscuro con una cadena articulada de tres piezas negras que se arrastra, se balancea y gira con física elástica.",
+  "features": [
+    "Cadena articulada de 3 piezas negras con física elástica",
+    "Arrastrar, balancear, doblar y girar con dedo o ratón",
+    "Sonido de clic suave opcional con botón discreto",
+    "Contador de movimientos guardado en el dispositivo",
+    "Diseño oscuro y limpio pensado para el celular"
+  ],
+  "category": "fidget-toy",
+  "tags": [
+    "interactive",
+    "physics",
+    "dark-mode",
+    "mobile",
+    "relax"
+  ],
+  "last_updated": "2026-11-26T18:45:36.213Z"
+}

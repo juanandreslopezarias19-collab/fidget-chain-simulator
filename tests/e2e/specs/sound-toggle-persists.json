@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "sound-toggle-persists",
+    "kind": "interactive",
+    "goal": "Turn the click sound off and find it still off after a reload",
+    "requirementIndexes": [
+      7,
+      8,
+      9
+    ],
+    "acceptanceCriteriaIndexes": [
+      5
+    ],
+    "steps": [
+      "Press the sound toggle button",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectRole": {
+          "role": "button",
+          "name": "Desactivar sonido"
+        }
+      },
+      {
+        "afterStep": 1,
+        "expectRole": {
+          "role": "button",
+          "name": "Desactivar sonido"
+        }
+      }
+    ]
+  }
+}

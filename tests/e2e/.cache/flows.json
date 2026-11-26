@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "flows": {
+    "drag-chain-and-count": {
+      "flowId": "drag-chain-and-count",
+      "specDigest": "c64505dd4d077f1fbabce593d07c2048ecaf6cd35b94c743b70495b55255e914",
+      "status": "recorded",
+      "recordedAt": "2026-11-26T18:54:54.862Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "adee142896f4586aaa5bb9c8215a1e2e4d206fcffcd40511fd143cb80241cfe0.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "8da4a13cd8d5f9adb31b229871bf82c121c965a6",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "reset-counter": {
+      "flowId": "reset-counter",
+      "specDigest": "2293a63b0e4ed2aca0b55995ad9bc99c3f0c965814324a035c0eefd096387cef",
+      "status": "recorded",
+      "recordedAt": "2026-11-26T18:56:33.194Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "ec3374e28765065666d59782e9e6cfbd3b679330ac51dfe9f05bc63f1765e5dd.json",
+        "caefb439cebd4618b3d5d564f58049fc88468b39dd56c2daf58fd504487121c7.json"
+      ],
+      "ranAfter": [
+        "drag-chain-and-count",
+        "sound-toggle-persists"
+      ],
+      "ranWith": [
+        "drag-chain-and-count",
+        "sound-toggle-persists"
+      ],
+      "readOnly": true
+    },
+    "sound-toggle-persists": {
+      "flowId": "sound-toggle-persists",
+      "specDigest": "a52fc90cfc2e91e5bdf5c09eee4d5ccbff5bcc96e65cc8acf0bc2ad9e1720abd",
+      "status": "recorded",
+      "recordedAt": "2026-11-26T18:56:33.182Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "bb24bec6be7ef6c1f4c3edd3bc3d61d67032b5eafbf88e16708b315018789310.json"
+      ],
+      "ranAfter": [
+        "drag-chain-and-count"
+      ],
+      "ranWith": [
+        "drag-chain-and-count"
+      ],
+      "readOnly": true
+    }
+  }
+}
